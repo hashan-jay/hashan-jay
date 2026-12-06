@@ -1,6 +1,6 @@
 ## Hi, I'm Hashan 👋
 
-**Agentic Full-Stack Engineer · UI/UX Obsessed · Automation Specialist
+### Agentic Full-Stack Engineer · UI/UX Obsessed · Automation Specialist
 
 I ship products end-to-end, from a clean interface to a solid API.
 
