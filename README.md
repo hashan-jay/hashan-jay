@@ -41,7 +41,7 @@ I ship products end-to-end, from a clean interface to a solid API.
 ![Python](https://skillicons.dev/icons?i=python)
 ![Django](https://skillicons.dev/icons?i=django)
 ![R](https://skillicons.dev/icons?i=r)
-![OpenAPI](https://skillicons.dev/icons?i=swagger)
+![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Userscripts-00447e?style=for-the-badge&logo=tampermonkey&logoColor=white)
 ![Postman](https://skillicons.dev/icons?i=postman)
 ![VSCode](https://skillicons.dev/icons?i=vscode)
 ![Figma](https://skillicons.dev/icons?i=figma)
