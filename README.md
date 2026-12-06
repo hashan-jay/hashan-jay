@@ -1,11 +1,22 @@
 ## Hi, I'm Hashan 👋
 
-I'm Hashan, an undergraduate in Software Engineering.
+**Agentic Full-Stack Engineer · UI/UX Obsessed · Automation Specialist
 
-I'm passionate about Full Stack Web and Mobile application development.
-I expertise in Vanilla JavaScript(ES6+), TypeScript and it's frameworks (React.js, Next.js, Node.js), also C# (ASP.NET), PHP, SQL and other Web engineering languages.
-Also loves coding with Java, Python, C++ and R for Data Manipulation.
-Loves designing products as a UI/UX enthusiast.
+I ship products end-to-end, from a clean interface to a solid API.
+
+### What I build with
+`JavaScript (ES6+)` · `TypeScript` · `React.js` · `Next.js` · `Node.js`  
+`Django` · `ASP.NET (C#)` · `PHP` · `SQL`  
+`Java` · `Python` · `C++` · `R`
+
+### How I work
+- Design first, then code — I care how it *feels*, not only how it runs  
+- Prefer clear architecture over clever hacks  
+- Comfortable across web, mobile, and data work
+
+**Currently:** turning ideas into full-stack apps people actually enjoy using.
+
+→ Open an issue, star a repo, or say hi — let’s build something sharp.
 
 ## 🚀 Languages and Tools
 
