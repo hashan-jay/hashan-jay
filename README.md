@@ -1,4 +1,4 @@
-<img width="732" height="500" alt="image" src="https://github.com/user-attachments/assets/1be0e205-d54d-44fc-bb0a-b5ac5d6dee38" />## Hi, I'm Hashan 👋
+## Hi, I'm Hashan 👋
 
 ### Agentic Full-Stack Engineer · UI/UX Obsessed · Automation Specialist
 
