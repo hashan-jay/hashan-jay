@@ -1,4 +1,4 @@
-## Hi, I'm Hashan 👋
+<img width="732" height="500" alt="image" src="https://github.com/user-attachments/assets/1be0e205-d54d-44fc-bb0a-b5ac5d6dee38" />## Hi, I'm Hashan 👋
 
 ### Agentic Full-Stack Engineer · UI/UX Obsessed · Automation Specialist
 
@@ -22,12 +22,18 @@ I ship products end-to-end, from a clean interface to a solid API.
 
 ![HTML](https://skillicons.dev/icons?i=html)
 ![CSS](https://skillicons.dev/icons?i=css)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![TypeScript](https://skillicons.dev/icons?i=ts)
+![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![Vite](https://skillicons.dev/icons?i=vite)
 ![React](https://skillicons.dev/icons?i=react)
+![NextJS](https://skillicons.dev/icons?i=nextjs)
 ![PHP](https://skillicons.dev/icons?i=php)
 ![Wordpress](https://skillicons.dev/icons?i=wordpress)
 ![MySQL](https://skillicons.dev/icons?i=mysql)
+![Postgres](https://skillicons.dev/icons?i=postgres)
+![Redis](https://skillicons.dev/icons?i=redis)
 ![Java](https://skillicons.dev/icons?i=java)
 ![C++](https://skillicons.dev/icons?i=cpp)
 ![C#](https://skillicons.dev/icons?i=cs)
@@ -35,6 +41,11 @@ I ship products end-to-end, from a clean interface to a solid API.
 ![Python](https://skillicons.dev/icons?i=python)
 ![Django](https://skillicons.dev/icons?i=django)
 ![R](https://skillicons.dev/icons?i=r)
+![Scalar](https://skills.syvixor.com/api/icons?i=scalar)
+![Postman](https://skillicons.dev/icons?i=postman)
+![VSCode](https://skillicons.dev/icons?i=vscode)
+![Figma](https://skillicons.dev/icons?i=figma)
+![Canva](https://skills.syvixor.com/api/icons?i=canva)
 ![Photoshop](https://skillicons.dev/icons?i=ps)
 ![PremierPro](https://skillicons.dev/icons?i=pr)
 ![AfterEffects](https://skillicons.dev/icons?i=ae)
