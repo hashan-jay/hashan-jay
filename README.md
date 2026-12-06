@@ -20,6 +20,7 @@ I ship products end-to-end, from a clean interface to a solid API.
 
 ## 🚀 Languages and Tools
 
+![Git](https://skillicons.dev/icons?i=git)
 ![HTML](https://skillicons.dev/icons?i=html)
 ![CSS](https://skillicons.dev/icons?i=css)
 ![Tailwind](https://skillicons.dev/icons?i=tailwind)
@@ -41,7 +42,6 @@ I ship products end-to-end, from a clean interface to a solid API.
 ![Python](https://skillicons.dev/icons?i=python)
 ![Django](https://skillicons.dev/icons?i=django)
 ![R](https://skillicons.dev/icons?i=r)
-![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Userscripts-00447e?style=for-the-badge&logo=tampermonkey&logoColor=white)
 ![Postman](https://skillicons.dev/icons?i=postman)
 ![VSCode](https://skillicons.dev/icons?i=vscode)
 ![Figma](https://skillicons.dev/icons?i=figma)
